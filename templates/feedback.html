@@ -1,0 +1,25 @@
+<form method="POST">
+  <input type="text" name="name" id="name"
+         placeholder="Name"
+         onkeyup="validateText(this)"
+         onmouseover="highlight(this)"
+         onmouseout="removeHighlight(this)">
+
+  <input type="email" name="email" id="email"
+         placeholder="Email"
+         onkeyup="validateEmail(this)"
+         onmouseover="highlight(this)"
+         onmouseout="removeHighlight(this)">
+
+  <textarea name="message" id="message"
+            placeholder="Your Feedback"
+            onkeyup="validateText(this)"
+            onmouseover="highlight(this)"
+            onmouseout="removeHighlight(this)"></textarea>
+
+  <button type="submit" ondblclick="return confirmSubmit()">
+    Submit Feedback
+  </button>
+</form>
+
+<script src="/static/js/feedback.js"></script>
